@@ -84,7 +84,7 @@ jobs:
       uses: actions/checkout@v7
 
     - name: Install Python
-      uses: LizardByte/actions/actions/setup_python@0528b495e6af82b4d698ec6c907a9b1842622068
+      uses: LizardByte/actions/actions/setup_python@81873587bacc6842098865a35bbb32f2f21cee3b
       with:
         python-version: ${{ matrix.python-version }}
 
