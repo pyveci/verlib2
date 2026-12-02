@@ -225,7 +225,7 @@ class TestVersion:
             else False
         )
         if is_old_python:
-            pytest.skip("Test does not work on older Python versions")  # ty: ignore[too-many-positional-arguments, unused-ignore-comment, unused-ignore-comment]
+            pytest.skip("Test does not work on older Python versions")  # ty: ignore[invalid-argument-type, unused-ignore-comment, unused-ignore-comment]
 
         # Local version which includes a non-ASCII letter that matches
         # regex '[a-z]' when re.IGNORECASE is in force and re.ASCII is not
